@@ -4,8 +4,6 @@ Hinter einer von zwei Türen sitzt ein Tiger. Man darf hören (kostet etwas, die
 
 **[→ Demo live ausprobieren](https://sebastianhanisch-belief-wertfunktion-demo.streamlit.app/)** · [GitHub](https://github.com/sebastianhanisch-net/belief-wertfunktion-demo)
 
-*Die Live-Adresse gilt erst nach dem Deploy der App; bis dahin führt sie ins Leere.*
-
 Teil der Reihe „Teilbeobachtbare Entscheidungen“: [Reicht die letzte Meldung?](https://github.com/sebastianhanisch-net/verdeckter-zustand-demo), [Wie sicher muss man sein?](https://github.com/sebastianhanisch-net/belief-demo), [Abkürzungen beim Entscheiden unter Unsicherheit](https://github.com/sebastianhanisch-net/punktbasiert-demo), [Wie weit zurück?](https://github.com/sebastianhanisch-net/gedaechtnis-fenster-demo), [Lernen, ohne alles zu sehen](https://github.com/sebastianhanisch-net/pomdp-lernen-demo) und [Welches Verfahren wann?](https://github.com/sebastianhanisch-net/pomdp-verfahrenswahl-demo).
 
 Wie man den Belief aus den Antworten ausrechnet, zeigt die Demo [HMM-Dekodieren](https://github.com/sebastian-hanisch/hmm-decode-demo). Hier geht es darum, was er wert ist.
