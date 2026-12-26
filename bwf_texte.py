@@ -234,10 +234,10 @@ FACHTEIL_EINMAL = (
 )
 
 LITERATUR = (
-    "**Literatur** (nur Kurzfassungen oder Teile gelesen, vor Verwendung am Original prüfen): Smallwood, Sondik (1973, Operations Research 21); "
-    "Kaelbling, Littman, Cassandra (1998, Artificial Intelligence 101); Cassandra, Littman, Zhang (1997, UAI). Der Tiger ist ein bekanntes "
-    "Standardbeispiel. Dass der Wert einer endlichen Aufgabe stückweise linear und konvex im Belief ist, ist Lehrbuchstoff; neu in diesem "
-    "Portfolio sind die Geraden selbst, ihr Wachstum, der Dauerbetrieb mit Neustart und die Preisgrenze."
+    "**Literatur.** [Kaelbling, Littman, Cassandra (1998)](https://people.csail.mit.edu/lpk/papers/aij98-pomdp.pdf), Artificial Intelligence 101: "
+    "der Wert einer endlichen Aufgabe ist stückweise linear und konvex im Belief (Abschnitt 4.1), das Tiger-Problem mit Hörgüte 0,85, Hörkosten 1, "
+    "Gewinn 10 und Strafe −100 (Abschnitt 5.1). Das erste exakte Verfahren für endliche Horizonte stammt von Sondik (dort Abschnitt 4.5). "
+    "Neu in diesem Portfolio sind die Geraden selbst, ihr Wachstum, der Dauerbetrieb mit Neustart und die Preisgrenze."
 )
 
 ABGRENZUNG = (

@@ -113,7 +113,14 @@ Werte als Paar (bei Tiger links, bei Tiger rechts), Hörgüte 0,85, Hörkosten 1
 
 ## Quellen
 
-Nur Kurzfassungen oder Teile gelesen, vor Verwendung am Original prüfen: Smallwood, Sondik (1973, Operations Research 21); Kaelbling, Littman, Cassandra (1998, Artificial Intelligence 101); Cassandra, Littman, Zhang (1997, UAI). Dass der Wert einer endlichen Aufgabe stückweise linear und konvex im Belief ist, ist Lehrbuchstoff; der Tiger ist ein bekanntes Standardbeispiel. Keine Zahl aus der Literatur steht im Code.
+Kaelbling, Littman, Cassandra, „Planning and acting in partially observable stochastic domains“, Artificial Intelligence 101, 1998, S. 99–134 ([PDF](https://people.csail.mit.edu/lpk/papers/aij98-pomdp.pdf)):
+
+* Abschnitt 4.1: Der Wert einer endlichen Aufgabe ist stückweise linear und konvex im Belief; jede Gerade gehört zu einem Politikbaum.
+* Abschnitt 4.2: Pläne, die nirgends die besten sind, fallen weg.
+* Abschnitt 4.5: Das erste exakte Verfahren für endliche Horizonte stammt von Sondik (zitiert: Smallwood, Sondik, Operations Research 21, 1973, S. 1071–1088).
+* Abschnitt 5.1: das Tiger-Problem mit Neustart nach dem Öffnen, Hörgüte 0,85, Hörkosten 1, Gewinn 10 und Strafe −100. Das sind die Standardwerte der Demo.
+
+Alle gemessenen Zahlen dieser README sind eigene Rechnungen.
 
 Verwandtes: [Verfahrenswahl: Baum, Szenario-LP oder Zustandsrechnung](https://sebastianhanisch-entscheidung-verfahrenswahl-demo.streamlit.app/) rechnet mit einem Belief und stoppt nach endlich vielen Tests; [Wert der Information: EVPI und VSS](https://github.com/sebastian-hanisch/newsvendor-evpi-demo) entscheidet nur einmal.
 
