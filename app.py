@@ -55,6 +55,19 @@ with st.container(key="kopf"):
     st.title(f"💡 {C.APP_TITLE}")
 st.markdown(T.INTRO)
 
+# erklaerseite:einfach:start (erzeugt von tools/set_demo_explainer.py (Website-Repo) aus tools/content/explainers/was-ist-eine-vermutung-wert-erklaert.json, nicht von Hand ändern)
+with st.expander("💬 In einfachen Worten"):
+    st.markdown(
+        """
+Man weiß nicht sicher, was wirklich ist, sondern hat nur eine Vermutung darüber (in der Fachsprache Belief). Was diese Vermutung wert ist, hängt davon ab, was man mit ihr Bestes tun kann.
+
+Jeder Plan, was man nach welcher Meldung tut, ergibt über der Vermutung eine gerade Linie. Die oberste Linie zeigt den Wert. Eine einzelne weitere Meldung kann wertlos sein, weil sie die Entscheidung nicht umkehren kann, mehrere zusammen können trotzdem etwas wert sein. Die Demo zeigt das am Beispiel eines Tigers hinter einer von zwei Türen: Man darf hören oder eine Tür öffnen und sieht, wann sich eine weitere Antwort lohnt.
+
+[Ausführlich und verständlich erklärt, mit Fachteil](https://sebastianhanisch.net/was-ist-eine-vermutung-wert-erklaert.html)
+        """
+    )
+# erklaerseite:einfach:end
+
 with st.expander("So funktioniert die Demo", expanded=True):
     st.markdown(T.SO_FUNKTIONIERT)
 
@@ -153,6 +166,23 @@ with st.expander("🚧 Wo die Annahmen enden"):
     st.markdown(T.GRENZEN)
 
 with st.expander("📐 Mathematische Formulierung"):
+    # erklaerseite:lesehilfe:start (erzeugt von tools/set_demo_explainer.py (Website-Repo) aus tools/content/explainers/was-ist-eine-vermutung-wert-erklaert.json, nicht von Hand ändern)
+    st.markdown(
+        r"""
+**Lesehilfe.** Gegeben sind drei Aktionen (hören, linke oder rechte Tür öffnen), der Belief, die Hörgüte und die Hörkosten. Gesucht ist, was die Lage bei einem Belief wert ist und bis zu welchem Preis sich Hören lohnt.
+
+| Symbol | Bedeutung |
+|---|---|
+| $x$ | Belief: Wahrscheinlichkeit „Tiger rechts“ |
+| $q$ | Hörgüte: Wahrscheinlichkeit, dass das Hören richtig liegt |
+| $c$ | Hörkosten |
+| $V_h(x)$ | Wert bei $h$ verbleibenden Schritten |
+| $\alpha$ | Gerade eines Plans: Wert bei Tiger links und bei Tiger rechts |
+
+[Schritt für Schritt erklärt, mit Herleitung und Literatur](https://sebastianhanisch.net/was-ist-eine-vermutung-wert-erklaert.html#fachleute)
+        """
+    )
+    # erklaerseite:lesehilfe:end
     st.markdown(T.MATHE)
 
 st.markdown("---")
